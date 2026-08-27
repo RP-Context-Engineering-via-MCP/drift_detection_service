@@ -6,6 +6,18 @@ from app.models.behavior import BehaviorRecord, ConflictRecord
 from app.models.snapshot import BehaviorSnapshot
 from app.models.drift import DriftSignal, DriftEvent, DriftType, DriftSeverity
 
+from app.models.mcp_server import (
+    MCPServerConfig,
+    MCPTool,
+    MCPOwnership,
+    MCPTelemetry,
+    MCPStateSnapshot,
+    MCPDriftFinding,
+    MCPDriftReport,
+    MCPDriftSeverity,
+    MCPDriftType
+)
+
 __all__ = [
     "BehaviorRecord",
     "ConflictRecord",
@@ -14,4 +26,13 @@ __all__ = [
     "DriftEvent",
     "DriftType",
     "DriftSeverity",
+    "MCPServerConfig",
+    "MCPTool",
+    "MCPOwnership",
+    "MCPTelemetry",
+    "MCPStateSnapshot",
+    "MCPDriftFinding",
+    "MCPDriftReport",
+    "MCPDriftSeverity",
+    "MCPDriftType"
 ]

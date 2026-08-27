@@ -12,5 +12,6 @@ Each detector extends BaseDetector and operates on BehaviorSnapshot pairs.
 """
 
 from app.detectors.base import BaseDetector
+from app.detectors.mcp_drift_detector import MCPDriftDetector
 
-__all__ = ["BaseDetector"]
+__all__ = ["BaseDetector", "MCPDriftDetector"]
